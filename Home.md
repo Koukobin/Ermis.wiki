@@ -1,6 +1,6 @@
-# Home
+# User Guide
 
-Welcome to the ChatApp wiki! This wiki aims to provide a thorough guide regarding ChatApp's philosophy, installation, features and various other things related to the project.
+Welcome to the ChatApp wiki! This wiki aims to provide a thorough guide regarding ChatApp's philosophy, installation, features and various other aspects of the project.
 
 Keep in mind, that this wiki is still a work in progress and certain parts may be unfinished.
 
