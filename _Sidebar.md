@@ -1,10 +1,10 @@
-**Wiki**
+# **Wiki**
 
-* # [Introduction](https://github.com/Koukobin/ChatApp/wiki)
+* ### [Introduction](https://github.com/Koukobin/ChatApp/wiki)
 
-**ChatApp-Server**
+## **ChatApp-Server**
 
-* # [Installation](https://github.com/Koukobin/ChatApp/wiki/ChatApp%E2%80%90Server-Installation)
+* ### [Installation](https://github.com/Koukobin/ChatApp/wiki/ChatApp%E2%80%90Server-Installation)
 
 
 
