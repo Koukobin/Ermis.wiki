@@ -1,7 +1,7 @@
 ## Display name & username
 The term "display name" and "username" are used interchangeably throughout the project. Do not be confused when you encounter in one place "username" and "display name" in another.
 
-## Hash & salt
+## Hashing & salt
 If you’re new to cryptography, terms like hash and salt may sound unfamiliar. In layman term's, hashing is the process of transforming data (e.g a password) into an irreversible value. By hashing sensitive information, invaders have no way of 
 knowing what the initial password was (before being hashed).
 
