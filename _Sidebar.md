@@ -11,5 +11,5 @@
 ## **ChatApp-Common**
 
 ## [Glossary](https://github.com/Koukobin/ChatApp/wiki/Glossary)
-## [Entry/Registration](https://github.com/Koukobin/ChatApp/wiki/Entry)
+## [Entry](https://github.com/Koukobin/ChatApp/wiki/Entry)
 
