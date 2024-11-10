@@ -4,7 +4,7 @@
 
 ## **ChatApp-Server**
 
-* [Home](https://github.com/Koukobin/ChatApp/wiki/ChatApp-Sever Home)
+* [Home](https://github.com/Koukobin/ChatApp/wiki/ChatApp‐Server-Home)
 * [Installation](https://github.com/Koukobin/ChatApp/wiki/ChatApp%E2%80%90Server-Installation)
 
 ## **ChatApp-Client**
