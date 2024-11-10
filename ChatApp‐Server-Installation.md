@@ -12,6 +12,7 @@ ChatApp-Server is currently available exclusively for Linux distributions - and 
 To get the server running, follow these steps:
 
 1. **Generate an SSL Certificate**
+    - I highly recommend this guide on generating SSL certificates: [_Getting Started with SSL certificates_](https://www.youtube.com/watch?v=VH4gXcvkmOY)
 2. **Configure Database:**
     1. Install PostgreSQL.
        ```bash
