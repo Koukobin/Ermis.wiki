@@ -18,18 +18,19 @@ To get the server running, follow these steps:
        ```bash
        sudo apt install postgresql-14
        ```
-    2. Switch to the PostgreSQL user:
+    2. Access the PostgreSQL shell:
        ```bash
        sudo -i -u postgres
        ```
-    3. Access the PostgreSQL shell:
-       ```bash
-       psql -h 127.0.0.1 -U chatapp_admin -d chatapp_database
-       ```
-    4. Create a new user and database:
+    3. Create a new user and database:
        ```sql
        CREATE USER chatapp_admin WITH PASSWORD 'password';
        CREATEDB chatapp_database;
+       GRANT ALL PRIVILEGES ON DATABASE chatapp_database to chatapp_admin;
+       ```
+    4. Access the PostgreSQL database:
+       ```bash
+       psql -h 127.0.0.1 -U chatapp_admin -d chatapp_database
        ```
 
     The rest of the database will be automatically configured once the server runs.
