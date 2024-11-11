@@ -15,4 +15,5 @@
 
 ### [Glossary](https://github.com/Koukobin/ChatApp/wiki/Glossary)
 ### [Entry](https://github.com/Koukobin/ChatApp/wiki/Entry)
+### [License](https://github.com/Koukobin/ChatApp/wiki/License)
 
