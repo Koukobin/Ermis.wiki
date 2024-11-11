@@ -13,6 +13,6 @@
 
 ## **ChatApp-Common**
 
-## [Glossary](https://github.com/Koukobin/ChatApp/wiki/Glossary)
-## [Entry](https://github.com/Koukobin/ChatApp/wiki/Entry)
+### [Glossary](https://github.com/Koukobin/ChatApp/wiki/Glossary)
+### [Entry](https://github.com/Koukobin/ChatApp/wiki/Entry)
 
