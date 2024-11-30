@@ -24,9 +24,9 @@ To get the server running, follow these steps:
        ```
     3. Create a new user and database:
        ```sql
-       CREATE USER chatapp_admin WITH PASSWORD 'password';
-       CREATEDB chatapp_database;
-       GRANT ALL PRIVILEGES ON DATABASE chatapp_database to chatapp_admin;
+       psql -U postgres -c "CREATE USER chatapp_admin WITH PASSWORD 'ermis_password';"
+       createdb chatapp_database;
+       psql -U postgres -c "GRANT ALL PRIVILEGES ON DATABASE chatapp_database to chatapp_admin;"
        ```
     4. Access the PostgreSQL database:
        ```bash
