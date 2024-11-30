@@ -20,13 +20,14 @@ To get the server running, follow these steps:
        ```
     2. Access the PostgreSQL shell:
        ```bash
-       sudo -i -u postgres
+       sudo -u postgres psql
        ```
     3. Create a new user and database:
        ```sql
-       psql -U postgres -c "CREATE USER chatapp_admin WITH PASSWORD 'ermis_password';"
-       createdb chatapp_database;
-       psql -U postgres -c "GRANT ALL PRIVILEGES ON DATABASE chatapp_database to chatapp_admin;"
+       CREATE USER ermis_admin WITH PASSWORD 'ermis_password';
+       CREATE DATABASE ermis_database;
+       GRANT ALL PRIVILEGES ON DATABASE ermis_database to ermis_admin;
+       GRANT ALL ON SCHEMA public TO ermis_admin;
        ```
     4. Access the PostgreSQL database:
        ```bash
