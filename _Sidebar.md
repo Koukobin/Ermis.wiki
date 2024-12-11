@@ -1,19 +1,19 @@
 # **Wiki**
 
-* [Introduction](https://github.com/Koukobin/ChatApp/wiki)
+* [Introduction](https://github.com/Koukobin/Ermis/wiki)
 
-## **ChatApp-Server**
+## **Ermis-Server**
 
-* [Home](https://github.com/Koukobin/ChatApp/wiki/ChatApp‐Server-Home)
-* [Installation](https://github.com/Koukobin/ChatApp/wiki/ChatApp%E2%80%90Server-Installation)
+* [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Server-Home)
+* [Installation](https://github.com/Koukobin/Ermis/wiki/ChatApp%E2%80%90Server-Installation)
 
-## **ChatApp-Client**
+## **Ermis-Client**
 
-* [Home](https://github.com/Koukobin/ChatApp/wiki/ChatApp‐Client-Home)
+* [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Client-Home)
 
-## **ChatApp-Common**
+## **Ermis-Common**
 
-### [Glossary](https://github.com/Koukobin/ChatApp/wiki/Glossary)
-### [Entry](https://github.com/Koukobin/ChatApp/wiki/Entry)
-### [License](https://github.com/Koukobin/ChatApp/wiki/License)
+### [Glossary](https://github.com/Koukobin/Ermis/wiki/Glossary)
+### [Entry](https://github.com/Koukobin/Ermis/wiki/Entry)
+### [License](https://github.com/Koukobin/Ermis/wiki/License)
 
