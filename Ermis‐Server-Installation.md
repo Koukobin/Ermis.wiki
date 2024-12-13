@@ -20,7 +20,7 @@ To get the server running, follow these steps:
        ```
     2. Access the PostgreSQL shell:
        ```bash
-       sudo -u postgres psql
+       sudo -i -u postgres
        ```
     3. Create a new user and database:
        ```sql
