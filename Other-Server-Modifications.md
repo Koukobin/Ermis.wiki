@@ -1,6 +1,4 @@
-# Other Server Modifications
-
-## Configuring User Login Expiration
+# Configuring User Login Expiration
 
 If you want to set an expiration date for users who have been logged in, follow the steps below: First, ensure that `cron` is installed on your server:
 
