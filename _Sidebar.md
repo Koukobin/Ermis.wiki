@@ -4,13 +4,13 @@
 
 ## **Ermis-Server**
 
-* [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Server-Home)
-* [Installation](https://github.com/Koukobin/Ermis/wiki/ChatApp%E2%80%90Server-Installation)
+* [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Server Home)
+* [Installation](https://github.com/Koukobin/Ermis/wiki/ChatApp-Server-Installation)
 * [Other Server Modifications](https://github.com/Koukobin/Ermis/wiki/Other-Server-Modifications)
 
 ## **Ermis-Client**
 
-* [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Client-Home)
+* [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Client Home)
 
 ## **Ermis-Common**
 
