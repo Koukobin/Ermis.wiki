@@ -5,7 +5,7 @@
 ## **Ermis-Server**
 
 * [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Server Home)
-* [Installation](https://github.com/Koukobin/Ermis/wiki/ChatApp-Server-Installation)
+* [Installation](https://github.com/Koukobin/Ermis/wiki/Ermis-Server-Installation)
 * [Other Server Modifications](https://github.com/Koukobin/Ermis/wiki/Other-Server-Modifications)
 
 ## **Ermis-Client**
