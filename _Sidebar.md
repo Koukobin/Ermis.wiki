@@ -10,7 +10,7 @@
 
 ## **Ermis-Client**
 
-* [Home](https://github.com/Koukobin/ChatApp/wiki/Ermis‐Client Home)
+* [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home)
 
 ## **Ermis-Common**
 
