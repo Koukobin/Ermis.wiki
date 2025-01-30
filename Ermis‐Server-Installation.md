@@ -20,14 +20,18 @@ To get the server running, follow these steps:
        ```
     2. Access the PostgreSQL shell:
        ```bash
-       sudo -i -u postgres
+       sudo -u postgres psql
        ```
     3. Create a new user and database:
        ```sql
        CREATE USER ermis_admin WITH PASSWORD 'ermis_password';
        CREATE DATABASE ermis_database;
        GRANT ALL PRIVILEGES ON DATABASE ermis_database to ermis_admin;
+       CREATE SCHEMA public;
        GRANT ALL ON SCHEMA public TO ermis_admin;
+       \c ermis_database;
+       SET search_path TO public;
+       ALTER ROLE ermis_admin SET search_path TO public;
        ```
     4. Access the PostgreSQL database:
        ```bash
