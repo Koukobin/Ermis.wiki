@@ -6,6 +6,7 @@
 
 * [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Home)
 * [Installation](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation)
+* [Self-Signed Certificate Generation](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation)
 * [Other Server Modifications](https://github.com/Koukobin/Ermis/wiki/Other-Server-Modifications)
 
 ## **Ermis-Client**
