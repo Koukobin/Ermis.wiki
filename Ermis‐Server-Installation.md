@@ -48,6 +48,6 @@ To get the server running, follow these steps:
     - Inside `/donation-settings/` folder you can place your donation page HTML or redirect clients to another website. There is already a very simply donation page integrated (it does not work all too well though).
     - Lastly `/database-settings/` folder you can determine all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credenetials (username, password, address port) on the settings.
 4. **Start the Server:**
-	- Once configured, **use the provided scripts** to run the application directly through the terminal:
-               1. `sudo systemctl enable ermis-server.service`
-               2. `sudo systemctl start ermis-server.service` or `./srv/Ermis-Server/Ermis-Server.sh`
+    - Once configured, **use the provided scripts** to run the application directly through the terminal:
+        1. `sudo systemctl enable ermis-server.service`
+        2. `sudo systemctl start ermis-server.service` or `./srv/Ermis-Server/Ermis-Server.sh`
