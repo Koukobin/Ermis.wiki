@@ -12,10 +12,10 @@
 ## **Ermis-Client**
 
 ### Desktop
-* [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home)
+* [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Desktop))
 
 ### Mobile
-* [Home]()
+* [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Mobile))
 * [Setup](https://github.com/Koukobin/Ermis/wiki/Flutter-Install)
 
 ## **Ermis-Common**
