@@ -1,6 +1,6 @@
 # Multi-Language Support
 
-**Ermis** now supports a wide array of languages! After a comprehensive refactoring of the server and client architecture, Ermis is finally able to offer numerous languages. There is even support for languages such as Ancient Greek and Latin! Sadly, though, for the time being, multi-language support has been implemented solely on the mobile app.
+**Ermis** now supports a wide array of languages! After a comprehensive refactoring of the server and client architecture, Ermis is finally able to offer numerous languages. There is even support for languages such as Ancient Greek and Latin! Sadly, though, for the time being, multi-language support is limited solely to the mobile application.
 
 ## Supported Languages
 
