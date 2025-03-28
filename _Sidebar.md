@@ -1,6 +1,7 @@
 # **Wiki**
 
 * [Introduction](https://github.com/Koukobin/Ermis/wiki)
+* [Multi-Language Support](https://github.com/Koukobin/Ermis/wiki/Multi%E2%80%90Language-Support)
 
 ## **Ermis-Server**
 
