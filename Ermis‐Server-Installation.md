@@ -40,13 +40,13 @@ To get the server running, follow these steps:
 
     The rest of the database will be automatically configured once the server runs.
 3. **Edit Configuration Files:**
-    - Navigate to `ermis-server/configs/`.
-    - You will be faced with a wide variety of configurations that can model the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything has already been established and optimized (though don't take my word for it). Nevertheless, you are free to tinker with the settings however you like.
-    - Inside `/server-settings/` folder you can modify all the settings related to the server - such as IP address, port, backlog, the number of virtual threads handling user interaction, the email users will be sent when creating an account or logging in and so forth.
+    - Navigate to `ermis-server/configs/`.You will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already established, optimized, and configured for maximum security (Although, I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings however you like.
+    - Inside `/server-settings/` folder you have to specify settings related to the server - such as IP address, port, backlog, the number of virtual threads handling user interaction, and even the encryption protocols and cipher-suites used.
     - Inside `/logger-settings/` folder you can configure the logging of the server - the logging style, the logger output etc.
     - Inside `/emailer-settings/` folder you are required to specify essential information for the emailer to operate as intended - username, password. Additionally, you are free to change the SMTP server and port.
+    - Inside `/email-templates/` folder you can customize the UI of emails sent to users, including the verification code UI.
     - Inside `/donation-settings/` folder you can place your donation page HTML or redirect clients to another website. There is already a very simply donation page integrated (it does not work all too well though).
-    - Lastly `/database-settings/` folder you can determine all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credenetials (username, password, address port) on the settings.
+    - Lastly `/database-settings/` folder you can modify all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credenetials (username, password, address port) on the settings.
 4. **Start the Server:**
     - Once configured, **use the provided scripts** to run the application directly through the terminal:
         1. `sudo systemctl enable ermis-server.service`
