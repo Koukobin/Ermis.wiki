@@ -50,4 +50,4 @@ To get the server running, follow these steps:
 4. **Start the Server:**
     - Once configured, **use the provided scripts** to run the application directly through the terminal:
         1. `sudo systemctl enable ermis-server.service`
-        2. `sudo systemctl start ermis-server.service` or `./srv/Ermis-Server/Ermis-Server.sh`
+        2. `sudo systemctl start ermis-server.service` or `cd /opt/ermis-server/ && ./ermis-server.sh`
