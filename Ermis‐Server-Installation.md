@@ -24,7 +24,7 @@ To get the server running, follow these steps:
        ```
     3. Create a new user and database:
        ```sql
-       CREATE USER ermis_admin WITH PASSWORD 'ermis_password';
+       CREATE USER ermis_admin WITH PASSWORD 'ermis_password'; -- CHANGE PASSWORD TO SOMETHING UNIQUE
        CREATE DATABASE ermis_database;
        GRANT ALL PRIVILEGES ON DATABASE ermis_database to ermis_admin;
        CREATE SCHEMA public;
