@@ -18,7 +18,7 @@
 
 ### Mobile
 * [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Mobile))
-* [Setup](https://github.com/Koukobin/Ermis/wiki/Flutter-Install)
+* [Setup](https://github.com/Koukobin/Ermis/wiki/MobileClientSetupGuide)
 
 ## **Ermis-Common**
 
