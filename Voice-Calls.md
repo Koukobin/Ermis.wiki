@@ -11,7 +11,7 @@ _**WebRTC**_ (Web Real-Time Communication), in short, is a free and open-source 
 With WebRTC, you benefit from:
 * **Direct Peer-to-Peer Communication**: Enjoy low-latency calls!
 * **Enhanced Security**: End-to-end encryption keeps calls private!
-* **Real-Time Performance**: Experience clear and efficient communication.
+* **Better Scalability**: Thanks to WebRTC's P2P communication, a heavy load is taken off the server!
 
 By extension, these advantages all translate into a smoother, more secure calling experience on Ermis!
 
