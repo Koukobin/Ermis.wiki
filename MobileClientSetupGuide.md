@@ -1,7 +1,6 @@
 # Ermis Mobile Flutter Client Setup Guide
 
-
-Setting up flutter and - to be more precise - the Android SDK and an Android Emulator is a pain the ass. Hence/Consequently, I decided to compose a simple setup guide for Flutter, including the Android SDK and an Android Emulator, to make setup more practical.
+Setting up flutter, - and to be more precise - the Android SDK and an Android Emulator is a pain the ass. Hence/Consequently, I decided to compose a simple setup guide for Flutter and the Android SDK - as well as an Android Emulator to accompany the latter -, to make setup more practical.
 
 ## Clone Repository
 ```bash 
