@@ -77,5 +77,14 @@ sdkmanager "platforms;android-33"
 
 sdkmanager "system-images;android-33;google_apis;x86_64"
 avdmanager create avd -n MyEmulator -k "system-images;android-33;google_apis;x86_64" --device "pixel"
+```
+
+## Debute Android emulator
+
+```bash
 emulator -avd MyEmulator
+```
+OR (Personally, I have found that the following command yields better overall performance and responsiveness)
+```bash
+emulator -avd MyEmulator     -no-snapshot-load     -no-boot-anim     -gpu host     -memory 4096     -accel on
 ```
