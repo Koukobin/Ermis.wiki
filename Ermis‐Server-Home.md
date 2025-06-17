@@ -5,3 +5,19 @@
 Ermis-Server is primarily built in **Java**. It uses [Netty](https://netty.io/),a non-blocking I/O client-server framework, that facilitates network communication in Java. Netty is trusted by several major tech companies due to its performance and scalability in handling high-throughput and low-latency applications. Some notable examples include: **_Twitter_**, **_Apple_**, **_Google_**, **_Amazon_**, **_WhatsApp_** and **_Spotify_**. All the aforementioned companies and apps differ radically on their services, yet, there is one common framework that they share which brings them to life: _**Netty**_. 
 
 For data management, Ermis-Server uses **PostgreSQL** as its database. After extensive trial and error, I settled with PostgreSQL due to a wide array of reasons, with its advanced indexing capabilities being the primary factor. By contrast, other relational databases like MySQL posed significant constraints in the database's structure, making PostgreSQL the most pragmatic solution for the application's needs.
+
+# Setup Project Locally
+
+In order to setup Ermis-Server locally, and tailoring it to your liking:
+
+1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
+2. Install JDK (**Version 17** or above)
+3. Install Maven ([How to setup Maven](https://www.geeksforgeeks.org/devops/how-to-install-maven-on-linux/))
+4. Execute the following line on your terminal from the head of the repository folder
+```bash
+mvn compile package install
+```
+5. Enter `Ermis-Server` folder, and finally you can run
+```bash
+mvn exec:exec
+```
