@@ -21,3 +21,10 @@ Since this is my first project of such enormous magnitude, I faced challenges pa
 I also began utilizing IO socket channels and much later down the line realized that NIO socket channels are best suited for such servers. Then I attempted to build my own NIO socket channel communication system. Ultimately, however, my endeavors were in vain and after some quick research, I realized there are frameworks specifically dedicated to these kinds of purposes. In the end, for the initial version of Ermis, I settled on Netty, a non-blocking I/O client-server framework.
 
 I encountered similar back-and-forths with the database - alternating between MySQL, PostgreSQL, MariaDB and maybe even considering Cassandra at some point. Ultimately, I settled on PostgreSQL.
+
+# Setup Project Locally
+
+In order to setup the Ermis repository and its components locally is relatively simple:
+
+1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
+2. Follow the setup process for its designated component individually ([Mobile Client](https://github.com/Koukobin/Ermis/wiki/MobileClientSetupGuide), [Desktop Client](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Desktop)#setup-project-locally), [Server](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Home#setup-project-locally))
