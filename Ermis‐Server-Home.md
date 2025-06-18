@@ -8,7 +8,7 @@ For data management, Ermis-Server uses **PostgreSQL** as its database. After ext
 
 # Setup Project Locally
 
-In order to setup Ermis-Server locally, and tailoring it to your liking:
+In order to setup Ermis-Server locally, and tailoring it to your liking — follow the steps below:
 
 1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
 2. Install JDK (**Version 17** or above)
