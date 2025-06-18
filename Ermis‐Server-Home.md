@@ -6,9 +6,9 @@ Ermis-Server is primarily built in **Java**. It uses [Netty](https://netty.io/),
 
 For data management, Ermis-Server uses **PostgreSQL** as its database. After extensive trial and error, I settled with PostgreSQL due to a wide array of reasons, with its advanced indexing capabilities being the primary factor. By contrast, other relational databases like MySQL posed significant constraints in the database's structure, making PostgreSQL the most pragmatic solution for the application's needs.
 
-# Setup Project Locally
+# Set up Project Locally
 
-In order to setup Ermis-Server locally, and tailoring it to your liking — follow the steps below:
+In order to set up Ermis-Server locally, and tailoring it to your liking — follow the steps below:
 
 1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
 2. Install JDK (**Version 17** or above)
