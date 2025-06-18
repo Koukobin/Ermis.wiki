@@ -6,9 +6,9 @@ Ermis-Client is programmed in Java and its UI components are powered by JavaFX. 
 
 In general, Java GUI applications are notorious for their horrendous UI designs (albeit, this is more a result of programmer incompetence rather than a flaw in the language itself); my goal was to defy this stereotype by creating a modern, professional-looking UI.
 
-# Setup Project Locally
+# Set up Project Locally
 
-In order to setup the Ermis-Client repository and its components locally is relatively simple:
+Setting up the Ermis-Client project is achieved via the following steps:
 
 1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
 2. Install JDK (**Version 17** or above)
