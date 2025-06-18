@@ -24,7 +24,7 @@ I encountered similar back-and-forths with the database - alternating between My
 
 # Setup Project Locally
 
-In order to setup the Ermis repository and its components locally is relatively simple:
+In order to setup the Ermis repository and its components locally follow the ensuing steps:
 
 1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
-2. Follow the setup process for its designated component individually ([Mobile Client](https://github.com/Koukobin/Ermis/wiki/MobileClientSetupGuide), [Desktop Client](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Desktop)#setup-project-locally), [Server](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Home#setup-project-locally))
+2. Follow the setup process for each _singula_ component individually ([Mobile Client](https://github.com/Koukobin/Ermis/wiki/MobileClientSetupGuide), [Desktop Client](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Desktop)#setup-project-locally), [Server](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Home#setup-project-locally))
