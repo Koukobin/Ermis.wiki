@@ -6,12 +6,13 @@
 
 ## Key Features
 
-- **Real-time Messaging**: Chat with friends, family, or colleagues instantly.
+- **Real-time Messaging**: Chat with friends and family instantly.
 - **Media Sharing**: Easily share images, videos, and documents within your chats.
+- **Video/Voice Calls**: Communicate with friends and family in real-time as if you are in person.
 - **Secure Connections**: Integrated with TLS in order to ensure privacy and security.
 
 ## Requirements
 
 - **Supported Platforms**:
-    - **Android**: Tested on API level 33  
-    - **iOS**: Not tested yet  
+    - **Android**: Tested on API level 33
+    - **iOS**: Not tested yet due to Apple's protectionist and closed-platform policies
