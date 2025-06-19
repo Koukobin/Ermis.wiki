@@ -84,3 +84,14 @@ OR (Personally, I have found that the following command yields better overall pe
 ```bash
 emulator -avd MyEmulator     -no-snapshot-load     -no-boot-anim     -gpu host     -memory 4096     -accel on
 ```
+
+# Run App
+Navigate to the top of the flutter project and execute the following from the command line:
+
+```bash
+# First execute `./build.sh` to ensure built is updated correctly.
+./build.sh
+
+# Finally, start app
+flutter run
+``` 
