@@ -1,6 +1,6 @@
 # User Guide
 
-Welcome to the Ermis wiki! This wiki aims to provide a thorough guide regarding Ermis's philosophy, installation, features and various other aspects of the project.
+Welcome to the Ermis wiki! This wiki aims to provide a thorough guide regarding Ermi's philosophy, installation, features and various other aspects of the project.
 
 Keep in mind, that this wiki is still a work in progress and certain parts may be unfinished.
 
