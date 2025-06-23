@@ -1,4 +1,4 @@
-Ermis-Server is currently available exclusively for Linux distributions - and more specifically Debian-based distros - and this is unlikely to change in the near future.
+Ermis-Server is currently available exclusively for Linux distributions, specifically Debian-based ones, and this is unlikely to change in the near future.
 
 # Debian-based Linux distributions
 
@@ -11,9 +11,13 @@ Ermis-Server is currently available exclusively for Linux distributions - and mo
 
 To get the server running, follow these steps:
 
-1. **Generate an SSL Certificate**
+1. **Install JREv17+**
+    ```bash
+    sudo apt install openjdk-21-jre-headless # Not necessary to use OpenJDK or version 21 specifically
+    ```
+2. **Generate an SSL Certificate**
     - I highly recommend this guide on generating SSL certificates: [_Getting Started with SSL certificates_](https://www.youtube.com/watch?v=VH4gXcvkmOY)
-2. **Configure Database:**
+3. **Configure Database:**
     1. Install PostgreSQL.
        ```bash
        sudo apt install postgresql-14
@@ -33,13 +37,13 @@ To get the server running, follow these steps:
        SET search_path TO public;
        ALTER ROLE ermis_admin SET search_path TO public;
        ```
-    4. Access the PostgreSQL database:
+    4. Ensure you can access the PostgreSQL database:
        ```bash
        psql -h 127.0.0.1 -U ermis_admin -d ermis_database
        ```
 
     The rest of the database will be automatically configured once the server runs.
-3. **Edit Configuration Files:**
+4. **Edit Configuration Files:**
     - Navigate to `ermis-server/configs/`.You will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already established, optimized, and configured for maximum security (Although, I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings however you like.
     - Inside `/server-settings/` folder you have to specify settings related to the server - such as IP address, port, backlog, the number of virtual threads handling user interaction, and even the encryption protocols and cipher-suites used.
     - Inside `/logger-settings/` folder you can configure the logging of the server - the logging style, the logger output etc.
@@ -47,7 +51,7 @@ To get the server running, follow these steps:
     - Inside `/email-templates/` folder you can customize the UI of emails sent to users, including the verification code UI.
     - Inside `/donation-settings/` folder you can place your donation page HTML or redirect clients to another website. There is already a very simply donation page integrated (it does not work all too well though).
     - Lastly `/database-settings/` folder you can modify all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credenetials (username, password, address port) on the settings.
-4. **Start the Server:**
+5. **Start the Server:**
     - Once configured, **use the provided scripts** to run the application directly through the terminal:
         1. `sudo systemctl enable ermis-server.service`
         2. `sudo systemctl start ermis-server.service` or `cd /opt/ermis-server/ && ./ermis-server.sh`
