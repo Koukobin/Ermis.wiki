@@ -18,10 +18,12 @@ sudo apt-get install -y curl git unzip xz-utils zip libglu1-mesa
 
 sudo apt-get install libc6:amd64 libstdc++6:amd64 lib32z1 libbz2-1.0:amd64
 
-wget https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.27.0-stable.tar.xz
-tar xf flutter_linux_3.27.0-stable.tar.xz
+wget https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.29.0-stable.tar.xz
+tar xf flutter_linux_3.29.0-stable.tar.xz
 
 # Subsequently add Flutter to the Bash PATH
+echo '\n' >> ~/.bashrc
+echo '# Flutter' >> ~/.bashrc
 echo 'export PATH="$PATH:$HOME/flutter/bin"' >> ~/.bashrc
 source ~/.bashrc
 
@@ -30,37 +32,46 @@ sudo chown -R $(whoami):$(whoami) /opt/flutter
 flutter --version
 flutter doctor
 
+# Optional: upgrade flutter to latest version via `flutter upgrade`
+
 sudo apt install clang
 sudo apt install ninja-build
 
 ```
 
 ## Install Android SDK
-Download Android SDK Command-Line Tools
+Download Android SDK Command-Line Tools.
 
-You can download the latest version of the Android SDK Command-Line Tools from the official Android Developer website:
-
-- Go to Android SDK Downloads (https://developer.android.com/studio).
-- Scroll down to the "Command line tools only" section and download the appropriate version for Linux.
-
+> You can download the latest version of the Android SDK Command-Line Tools from the official Android Developer website:
+>
+> - Go to Android SDK Downloads (https://developer.android.com/studio).
+> - Scroll down to the "Command line tools only" section and download the appropriate version for Linux.
 
 ```bash
-mkdir -p ~/Android/Sdk/cmdline-tools
-mv ~/Downloads/commandlinetools-linux-11076708_latest.zip Android/Sdk/cmdline-tools/
+mkdir -p ~/Android/Sdk/
+mv ~/Downloads/`commandlinetools-linux-NUMBER_latest.zip` Android/Sdk/
 
-# Add `cmdline-tools` to Bash PATH
+# Add Android SDK to Bash PATH
+echo '\n' >> ~/.bashrc
+echo '# Android SDK' >> ~/.bashrc
 echo 'export ANDROID_HOME=$HOME/Android/Sdk' >> ~/.bashrc
 echo 'export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin' >> ~/.bashrc
+echo 'export PATH=$HOME/Android/Sdk/emulator:$PATH' >> ~/.bashrc
 source ~/.bashrc
 
-# Hover to `cmdline-tools` folder and extract the zip file
-cd $ANDROID_HOME/cmdline-tools/latest/bin
+# Hover to $ANDROID_HOME folder and extract the `cmdline-tools` zip file
+cd $ANDROID_HOME/
+unzip `commandlinetools-linux-NUMBER_latest.zip`
 
-Create folder `latest`
-mkdir latest 
-mv `whatever-name-it-is`
-cd latest/
-unzip `whatever-name-it-is`
+# Hover to `cmdline-tools` directory, and proceed with moving all contents into a 'latest' subfolder,
+# which is essential for the Android SDK to correctly locate and use the command-line tools (Ι truly 
+# want to know what luminary university graduate came up with this prerequisite).
+cd cmdline-tools
+mkdir latest
+
+shopt -s extglob     # Enable extended globbing
+mv !(latest) latest/ # Move everything into `latest` excluding itself
+shopt -u extglob     # Optionally disable extended globbing afterwards
 ```
 
 ## Install Android emulator
