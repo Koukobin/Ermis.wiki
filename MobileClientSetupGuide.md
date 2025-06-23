@@ -32,15 +32,33 @@ sudo chown -R $(whoami):$(whoami) /opt/flutter
 flutter --version
 flutter doctor
 
-# Optional: upgrade flutter to latest version via `flutter upgrade`
-
 sudo apt install clang
 sudo apt install ninja-build
-
 ```
+> **Optional:** Upgrade Flutter to latest version:
+>
+> ```bash
+> flutter upgrade
+> ```
+>
+> **Note:** If you encounter the following error: `/usr/bin/env: ‘bash\r’: No such file or directory`  
+>
+> Run these commands to fix it using `dos2unix`:
+>
+> ```bash
+> sudo apt install dos2unix
+> dos2unix /opt/flutter/bin/flutter
+> find /opt/flutter/bin -type f -exec dos2unix {} +
+> ```
+>
+> Alternatively, if you don't want to install or use `dos2unix`, run:
+> ```bash
+> sed -i 's/\r$//' /opt/flutter/bin/flutter
+> find /opt/flutter/bin -type f -exec sed -i 's/\r$//' {} +
+> ```
 
 ## Install Android SDK
-Download Android SDK Command-Line Tools.
+Download the Android SDK Command-Line Tools.
 
 > You can download the latest version of the Android SDK Command-Line Tools from the official Android Developer website:
 >
