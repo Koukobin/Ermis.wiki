@@ -22,7 +22,8 @@
 
 ## **Ermis-Common**
 
-### [Glossary](https://github.com/Koukobin/Ermis/wiki/Glossary)
-### [Entry](https://github.com/Koukobin/Ermis/wiki/Entry)
-### [License](https://github.com/Koukobin/Ermis/wiki/License)
+#### [Release Policy](https://github.com/Koukobin/Ermis/wiki/ReleasePolicy)
+#### [Glossary](https://github.com/Koukobin/Ermis/wiki/Glossary)
+#### [Entry](https://github.com/Koukobin/Ermis/wiki/Entry)
+#### [License](https://github.com/Koukobin/Ermis/wiki/License)
 
