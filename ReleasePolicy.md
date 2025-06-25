@@ -43,8 +43,8 @@ Effectively, each component gets its own version release independently in accord
 
 ## Example Workflow
 
-1. You fix a UI bug (E.g you fixed out of bounds buttons in a dialog by adding width constraints to their encompassing containers) in the Mobile client →  
-   Bump `client-mobile-v1.0.1` → `client-mobile-v1.0.2-rc1`  
+1. You fix a UI bug (e.g you fixed out of bounds buttons in a dialog by adding width constraints to their encompassing containers) in the Mobile client →  
+   Bump `client-mobile-v1.0.1-rc1` → `client-mobile-v1.0.2-rc1`  
    (Server remains at `server-v1.0.1-rc1`, Desktop Client at `client-desktop-v1.0.0-rc1`)
 
 2. You add a non-breaking brand new screen to Desktop Client →  
@@ -55,8 +55,8 @@ Effectively, each component gets its own version release independently in accord
 
 ## Release Notes & Documentation
 
-- Every release is documented (More or less) in the GitHub Releases page with:
+- Every release is documented (More or less) in the GitHub Releases page with a:
    - **Brief overview**  
    - **Change log** (new features, fixes, breaking changes)  
-   - **Packages/Installers**
+   - **Source Code**
 
