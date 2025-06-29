@@ -22,7 +22,8 @@ wget https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/
 tar xf flutter_linux_3.29.0-stable.tar.xz
 
 # Subsequently add Flutter to the Bash PATH
-echo '\n' >> ~/.bashrc
+echo '' >> ~/.bashrc
+echo '' >> ~/.bashrc
 echo '# Flutter' >> ~/.bashrc
 echo 'export PATH="$PATH:$HOME/flutter/bin"' >> ~/.bashrc
 source ~/.bashrc
@@ -70,7 +71,8 @@ mkdir -p ~/Android/Sdk/
 mv ~/Downloads/`commandlinetools-linux-NUMBER_latest.zip` Android/Sdk/
 
 # Add Android SDK to Bash PATH
-echo '\n' >> ~/.bashrc
+echo '' >> ~/.bashrc
+echo '' >> ~/.bashrc
 echo '# Android SDK' >> ~/.bashrc
 echo 'export ANDROID_HOME=$HOME/Android/Sdk' >> ~/.bashrc
 echo 'export PATH=$PATH:$ANDROID_HOME/cmdline-tools/latest/bin' >> ~/.bashrc
