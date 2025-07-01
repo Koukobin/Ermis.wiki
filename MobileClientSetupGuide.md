@@ -125,4 +125,8 @@ Navigate to the top of the flutter project and execute the following from the co
 
 # Finally, start app
 flutter run
-``` 
+```
+
+> **Note:** If you encounter "filename too long" errors, you may have to move the ermis_client flutter app in a non-encrypted partition.  
+> More information regarding this issue [here](https://github.com/flutter/flutter/issues/138748) and [here](https://stackoverflow.com/questions/77511262/cant-run-flutter-project-on-emulator-filename-too-long-error/77518558).
+>
