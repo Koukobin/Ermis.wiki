@@ -10,14 +10,12 @@
 * [Installation](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation)
 * [Self-Signed Certificate Generation](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation)
 * [Other Server Modifications](https://github.com/Koukobin/Ermis/wiki/Other-Server-Modifications)
-
 * [How To Import Project Into Eclipse](https://github.com/Koukobin/Ermis/wiki/How-To-Import-Project-Into-Eclipse)
 
 ## **Ermis-Client**
 
 ### Desktop
 * [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Desktop))
-
 * [How To Import Project Into Eclipse](https://github.com/Koukobin/Ermis/wiki/How-To-Import-Project-Into-Eclipse)
 
 ### Mobile
