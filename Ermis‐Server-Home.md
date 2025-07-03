@@ -8,16 +8,17 @@ For data management, Ermis-Server uses **PostgreSQL** as its database. After ext
 
 # Set up Project Locally
 
-In order to set up Ermis-Server locally, and tailoring it to your liking — follow the steps below:
+In order to set up Ermis-Server locally, and tailor it to your liking — follow the steps below:
 
 1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
 2. Install JDK (**Version 17** or above)
 3. Install Maven ([How to setup Maven](https://www.geeksforgeeks.org/devops/how-to-install-maven-on-linux/))
-4. Execute the following line on your terminal from the head of the repository folder
+4. Execute `build.sh` on your terminal from the root directory of the source tree
 ```bash
-mvn compile package install
+chmod +x build.sh
+./build.sh
 ```
 5. Enter `Ermis-Server` folder, and finally you can run
 ```bash
-mvn exec:exec
+mvn exec:java
 ```
