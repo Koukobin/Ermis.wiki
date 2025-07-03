@@ -8,16 +8,17 @@ In general, Java GUI applications are notorious for their horrendous UI designs 
 
 # Set up Project Locally
 
-Setting up the Ermis-Client project is achieved via the following steps:
+Setting up the Ermis-Client project can be achieved via the following steps:
 
 1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
 2. Install JDK (**Version 17** or above)
 3. Install Maven ([How to setup Maven](https://www.geeksforgeeks.org/devops/how-to-install-maven-on-linux/))
-4. Execute the following line on your terminal from the head of the repository folder
+4. Execute `build.sh` on your terminal from the root directory of the source tree
 ```bash
-mvn compile package install
+chmod +x build.sh
+./build.sh
 ```
-5. Enter `Ermis-Server` folder, and finally you can run
+5. Enter `Ermis-Client/Desktop` folder, and finally you can run
 ```bash
-mvn exec:exec
+mvn exec:java
 ```
