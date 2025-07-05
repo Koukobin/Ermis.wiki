@@ -2,7 +2,7 @@
 
 Hermes (Ermis in Greek; hence the application name), in ancient Greece was a prominent Olympian deity of the Dodecatheon in Greek religion and mythology; often considered the messenger of the gods. He was also broadly considered the protector of human heralds (i.e messengers), travelers, merchants, orators, and thieves. Additionally, thanks to the talaria - also known as winged sandals - he wore (also representing Ermi's trademark icon), he was able to move swiftly, promptly and freely between the worlds of the mortal and the divine.
 
-Hermes's represents every aspect and facet of the application - hence the reason I adopted him as the emblem and title of the app. How you interpret it is up to you.
+Hermes's embodies every aspect and facet of this application - communication; with speed and protection -, which is the reason I adopted him as both the emblem and title.
 
 ## Display name & username
 The term "display name" and "username" are used interchangeably throughout the project. Do not be confused when you encounter in one place "username" and "display name" in another.
