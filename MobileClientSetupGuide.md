@@ -61,6 +61,7 @@ sudo apt install ninja-build
 ## Install Android SDK
 Download the Android SDK Command-Line Tools.
 
+> [!TIP]
 > You can download the latest version of the Android SDK Command-Line Tools from the official Android Developer website:
 >
 > - Go to Android SDK Downloads (https://developer.android.com/studio).
@@ -127,6 +128,7 @@ Navigate to the top of the flutter project and execute the following from the co
 flutter run
 ```
 
+> [!NOTE]
 > **Note:** If you encounter "filename too long" errors, you may have to move the ermis_client flutter app in a non-encrypted partition.  
 > More information regarding this issue [here](https://github.com/flutter/flutter/issues/138748) and [here](https://stackoverflow.com/questions/77511262/cant-run-flutter-project-on-emulator-filename-too-long-error/77518558).
 >
