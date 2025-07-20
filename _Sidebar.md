@@ -15,7 +15,7 @@
 ## **Ermis Clients**
 
 ### Desktop
-* [Home](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Desktop))
+* [Home](https://github.com/Koukobin/Ermis/wiki/Mercury%E2%80%90Client-Home-(Desktop))
 * [How To Import Project Into Different IDEs](https://github.com/Koukobin/Ermis/wiki/Importing-Maven-Java-Project-in-Different-IDEs)
 
 ### Mobile
