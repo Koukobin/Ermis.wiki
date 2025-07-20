@@ -4,6 +4,10 @@ Hermes (Ermis in Greek; hence the application name), in ancient Greece was a pro
 
 Hermes's embodies every aspect and facet of this application - communication; with speed, efficacy and protection -, which is the reason I adopted him as both the emblem and title.
 
+## Mercury
+
+Mercury - not to be confused with the chemical element or the planet - was the Roman equivalent of the Greek god Hermes. Both deities were depicted with winged sandals and a winged helmet or hat, and both carried the caduceus (a staff with snakes).
+
 ## Display name & username
 The term "display name" and "username" are used interchangeably throughout the project. Do not be confused when you encounter in one place "username" and "display name" in another.
 
