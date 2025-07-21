@@ -4,7 +4,8 @@ Welcome to the Ermis wiki! This wiki aims to provide a thorough guide regarding 
 
 _Keep in mind that this wiki is still a work in progress, and certain parts may be unfinished._
 
-- **Ermis-Client**: The user-facing client application for communication.
+- **Mercury-Client (Desktop)**: The user-facing desktop client application for communication.
+- **Ermis Μ (Mobile)**: The mobile client-side application powered by Flutter.
 - **Ermis-Server**: The backend server that handles everything related to server-side.
 - **Ermis-Common**: The shared library containing common functionalities and utilities used by both the client and server.
 
@@ -27,4 +28,4 @@ I encountered similar back-and-forths with the database - alternating between My
 In order to set up the Ermis repository and its components locally follow the ensuing steps:
 
 1. Clone repository ([How to clone GitHub repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository))
-2. Follow the setup process for each _singula_ component individually ([Mobile Client](https://github.com/Koukobin/Ermis/wiki/MobileClientSetupGuide), [Desktop Client](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Client-Home-(Desktop)#setup-project-locally), [Server](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Home#setup-project-locally))
+2. Follow the setup process for each _singula_ component individually ([Mobile Client](https://github.com/Koukobin/Ermis/wiki/MobileClientSetupGuide), [Desktop Client](https://github.com/Koukobin/Ermis/wiki/Mercury%E2%80%90Client-Home-(Desktop)#setup-project-locally), [Server](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Home#setup-project-locally))
