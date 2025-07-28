@@ -19,7 +19,7 @@ The version number for a new release will always be set just before creating tha
 
 ## Server Versioning
 
-Server versioning is entirely identical - though with only one subtle nuance:
+Server versioning is entirely identical - though with one subtle nuance:
 
 > [!IMPORTANT]
 > Regarding server versioning, a server version which maintains compatibility with the clients - yet breaks backwards-compatibility - with previous ermis-server versions will be denoted with a -C flag in the version (e.g server-v1.5.6-C) standing for _CAREFUL_.
