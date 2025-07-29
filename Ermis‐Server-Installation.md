@@ -9,6 +9,8 @@ Ermis-Server is currently available exclusively for Linux distributions, specifi
 
 ## Setup Instructions
 
+Firstly, you will have to obtain and execute the appropriate server installer for you platform; you can acquire the latest Ermis-Server installer easily from [GitHub Releases](https://github.com/Koukobin/Ermis/releases?q=Server&expanded=true).
+
 To get the server running, follow these steps:
 
 1. **Install JREv17+**
