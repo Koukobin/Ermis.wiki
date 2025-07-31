@@ -98,4 +98,4 @@ You can also verify the PEM certificates:
 
 ## Conclusion
 
-You now have a CA, a server certificate signed by that CA, and both the JKS and PEM formats for your certificates and keys. You can use the JKS in Ermis Server (which is written predominantly in Java) and the PEM format in other sections of the server like Go, Node.js etc.
+That is the essence of it and now you have a CA, a server certificate signed by that CA, and both the JKS and PEM formats for your certificates and keys. You can use the JKS in Ermis Server (which is written predominantly in Java) and the PEM format in other sections of the server like Go, Node.js etc.
