@@ -1,6 +1,7 @@
 # Home
 
-**Ermis-Server** is an open-source, Java-based server-side application that handles communication and message routing for the Ermis platform designed for scalability and security.
+**Ermis-Server** is an open-source, Java-based backend application that handles everything related to the server-side for the Ermis platform, — including communication, message routing, and data sync —, designed with scalability and security in mind.
+
 
 Ermis-Server is primarily built in **Java**. It uses [Netty](https://netty.io/),a non-blocking I/O client-server framework, that facilitates network communication in Java. Netty is trusted by several major tech companies due to its performance and scalability in handling high-throughput and low-latency applications. Some notable examples include: **_Twitter_**, **_Apple_**, **_Google_**, **_Amazon_**, **_WhatsApp_** and **_Spotify_**. All the aforementioned companies and apps differ radically on their services, yet, there is one common framework that they share which brings them to life: _**Netty**_. 
 
