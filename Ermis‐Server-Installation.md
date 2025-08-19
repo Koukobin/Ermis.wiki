@@ -4,8 +4,22 @@ Ermis-Server is currently available exclusively for Linux distributions, specifi
 
 ## System Requirements
 
-* PostgreSQL (compatibility tested on version 14)
-* JREv17+
+1. **Install JREv17+**
+    ```bash
+    sudo apt install openjdk-21-jre-headless # Not necessary to use OpenJDK or version 21 specifically
+    ```
+2. **Install Database Management System:**
+    ```bash
+    sudo apt install postgresql-14
+    ```
+3. **Install Nginx:**
+    ```bash
+    sudo apt install nginx-full
+    ```
+4. **Install Coturn:**
+    ```bash
+    sudo apt install coturn
+    ```
 
 ## Setup Instructions
 
@@ -13,22 +27,15 @@ Firstly, you will have to obtain and execute the appropriate server installer fo
 
 To get the server running, follow these steps:
 
-1. **Install JREv17+**
-    ```bash
-    sudo apt install openjdk-21-jre-headless # Not necessary to use OpenJDK or version 21 specifically
-    ```
-2. **Generate an SSL Certificate**
+1. **Generate an SSL Certificate**
     - I highly recommend this guide on generating SSL certificates: [_Getting Started with SSL certificates_](https://www.youtube.com/watch?v=VH4gXcvkmOY)
-3. **Configure Database:**
-    1. Install PostgreSQL.
-       ```bash
-       sudo apt install postgresql-14
-       ```
-    2. Access the PostgreSQL shell:
+    > Alternatively, you can use the OpenSSL certificate generator located under `/opt/ermis-server/certificate` or follow this [basic guide](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation) I constructed/assembled to generate certificates through the terminal.
+2. **Configure Database:**
+    1. Access the PostgreSQL shell:
        ```bash
        sudo -u postgres psql
        ```
-    3. Create a new user and database:
+    2. Create a new user and database:
        ```sql
        CREATE USER ermis_admin WITH PASSWORD 'ermis_password'; -- CHANGE PASSWORD TO SOMETHING UNIQUE
        CREATE DATABASE ermis_database;
@@ -39,26 +46,25 @@ To get the server running, follow these steps:
        SET search_path TO public;
        ALTER ROLE ermis_admin SET search_path TO public;
        ```
-    4. Ensure you can access the PostgreSQL database:
+    3. Ensure you can access the PostgreSQL database:
        ```bash
        psql -h 127.0.0.1 -U ermis_admin -d ermis_database
        ```
 
     The rest of the database will be automatically configured once the server runs.
+3. Change into `ermis` user:
+    ```bash
+    sudo su ermis
+    ```
 4. **Edit Configuration Files:**
     - Navigate to `ermis-server/configs/`. There, you will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already optimized and configured for maximum security (I explicitly declare here, though, that I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings and modify them however you like.
-    - Inside `/server-settings/` folder you have to specify settings related to the server - such as IP address, port, backlog, the number of virtual threads handling user interaction, and even the encryption protocols, key exchange algorithms and cipher-suites used.
+    - Inside `/server-settings/` folder you have to specify settings related to the server - such as IP address, port, backlog, the number of threads handling user interaction, and even the encryption protocols, key exchange algorithms and cipher-suites used.
     - Inside `/logger-settings/` folder you can configure the logging of the server - the logging style, the logger output etc.
     - Inside `/emailer-settings/` folder you are required to specify essential information for the emailer to operate as intended - i.e. the username and password. Additionally, you are free to change the SMTP server and port.
     - Inside `/email-templates/` folder you can customize the UI of emails sent to users, including the verification code UI.
-    - Inside `/donation-settings/` folder you can place your donation page HTML or redirect clients to another website. There is already a very simply donation page integrated (it does not work all too well though).
-    - Lastly `/database-settings/` folder you can modify all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credenetials (username, password, address port) on the settings.
-5. Adjust server file permissions to make them accessible with only elevated privileges:
-     1. Navigate to the server installation folder and execute:
-         ```bash
-         chmod 000 **
-         ```
-6. **Start the Server:**
+    - Inside `/donation-settings/` folder you can place your donation page HTML or redirect clients to another website. There is already a very basic and rudimental donation page integrated (it does not work all too well though).
+    - Lastly `/database-settings/` folder you can modify all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credentials (username, password, address port) on the settings.
+5. **Start the Server:**
     - Once configured, **use the provided scripts** to run the application directly through the terminal:
         1. `sudo systemctl enable ermis-server.service`
         2. `sudo systemctl start ermis-server.service` or `cd /opt/ermis-server/ && ./ermis-server.sh`
