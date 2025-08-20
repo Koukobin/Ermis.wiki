@@ -54,7 +54,7 @@ To get the server running, follow these steps:
     The rest of the database will be automatically configured once the server runs.
 3. Change into `ermis` user:
     ```bash
-    sudo su ermis
+    su ermis
     ```
 4. **Edit Configuration Files:**
     - Navigate to `ermis-server/configs/`. There, you will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already optimized and configured for maximum security (I explicitly declare here, though, that I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings and modify them however you like.
