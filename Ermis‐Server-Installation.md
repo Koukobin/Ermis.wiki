@@ -45,6 +45,7 @@ To get the server running, follow these steps:
        \c ermis_database;
        SET search_path TO public;
        ALTER ROLE ermis_admin SET search_path TO public;
+       ALTER SCHEMA public OWNER TO ermis_admin;
        ```
     3. Ensure you can access the PostgreSQL database:
        ```bash
