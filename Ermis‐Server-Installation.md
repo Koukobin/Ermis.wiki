@@ -80,6 +80,6 @@ To get the server running, follow these steps:
    ```
 
 > [!IMPORTANT]
-> If you want to open the server to the globe, you will have to port forward all the aforementioned ports.
+> If you want to open the server to the globe, you will also have to port forward all the aforementioned ports.
 >
 > [How to port forward](https://medium.com/@richardrolfe/a-simple-port-forwarding-on-ubuntu-using-iptables-b94a8b47a8d9)
