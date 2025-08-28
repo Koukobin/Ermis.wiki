@@ -71,12 +71,12 @@ To get the server running, follow these steps:
         2. `sudo systemctl start ermis-server.service` or `cd /opt/ermis-server/ && ./ermis-server.sh`
 6. **Open UDP/TCP ports - if firewall is enabled:**
    ```bash
-      sudo ufw allow 80   # Required for Nginx server
-      sudo ufw allow 443  # Required for Nginx server
-      sudo ufw allow 9999 # Required for WebRTC signalling server
-      sudo ufw allow 5439 # Optional for WebRTC STUN/TURN  server (Will default to a public STUN/TURN server if not available)
-      sudo ufw allow 5440 # Optional for WebRTC STUN/TURN  server (Will default to a public STUN/TURN server if not available)
-      sudo ufw allow 5551 # Required for primary messaging server
+   sudo ufw allow 80   # Required for Nginx server
+   sudo ufw allow 443  # Required for Nginx server
+   sudo ufw allow 9999 # Required for WebRTC signalling server
+   sudo ufw allow 5439 # Optional for WebRTC STUN/TURN  server (Will default to a public STUN/TURN server if not available)
+   sudo ufw allow 5440 # Optional for WebRTC STUN/TURN  server (Will default to a public STUN/TURN server if not available)
+   sudo ufw allow 5551 # Required for primary messaging server
    ```
 
 > [!IMPORTANT]
