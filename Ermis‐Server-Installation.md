@@ -31,9 +31,11 @@ To get the server running, follow these steps:
 
 1. **Generate an SSL Certificate**
     - I highly recommend this guide on generating SSL certificates: [_Getting Started with SSL certificates_](https://www.youtube.com/watch?v=VH4gXcvkmOY)
-    > Alternatively, you can use the OpenSSL certificate generator located under `/opt/ermis-server/certificate` or follow this [basic guide](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation) I constructed/assembled to generate certificates through the terminal.
-> 
+> [!TIP]
+> Alternatively, you can use the OpenSSL certificate generator located under `/opt/ermis-server/certificate` or follow this [basic guide](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation) I constructed/assembled to generate certificates through the terminal.
+>
 > Or even more simply:
+>
 > ```bash
 > openssl req -x509 -days 3650 -newkey rsa:4096 \
 > -keyout selfsigned.key -out selfsigned.crt \
