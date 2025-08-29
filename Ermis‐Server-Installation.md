@@ -6,7 +6,7 @@ Ermis-Server is currently available exclusively for Linux distributions, specifi
 
 1. **Install Nginx:**
     ```bash
-    sudo add-apt-repository ppa:ondrej/nginx # Ensure correct PPA exists
+    sudo add-apt-repository ppa:ondrej/nginx # Ensure correct PPA exists (Depending on your distribution and version this may be redundant)
     sudo apt update
     sudo apt install nginx-full
     ```
@@ -39,23 +39,23 @@ To get the server running, follow these steps:
 > ```bash
 > openssl req -x509 -days 3650 -newkey rsa:4096 \
 > -keyout selfsigned.key -out selfsigned.crt \
-> -subj "/C=US/ST=State/L=City/O=Organization/OU=Unit/CN=example.com"
+> -subj "/C=US/ST=State/L=City/O=Organization/OU=Unit/CN=example.com" # CHANGE TO SOMETHING UNIQUE
 >
 > openssl pkcs12 -export \
 >  -in selfsigned.crt \
 >  -inkey selfsigned.key \
->  -name myalias \
+>  -name myalias \ # CHANGE TO SOMETHING UNIQUE
 >  -out selfsigned.p12 \
->  -passout pass:CHANGE_IT
+>  -passout pass:CHANGE_IT # CHANGE TO SOMETHING UNIQUE
 >
 > keytool -importkeystore \
->  -deststorepass CHANGE_IT \
->  -destkeypass CHANGE_IT \
+>  -deststorepass CHANGE_IT \ # CHANGE TO SOMETHING UNIQUE
+>  -destkeypass CHANGE_IT \ # CHANGE TO SOMETHING UNIQUE
 >  -destkeystore selfsigned.jks \
 >  -srckeystore selfsigned.p12 \
 >  -srcstoretype PKCS12 \
->  -srcstorepass CHANGE_IT \
->  -alias myalias
+>  -srcstorepass CHANGE_IT \ # CHANGE TO SOMETHING UNIQUE
+>  -alias myalias # CHANGE TO SOMETHING UNIQUE
 > ```
 >
 2. **Configure Database:**
@@ -74,6 +74,7 @@ To get the server running, follow these steps:
        SET search_path TO public;
        ALTER ROLE ermis_admin SET search_path TO public;
        ALTER SCHEMA public OWNER TO ermis_admin;
+       exit
        ```
     3. Ensure you can access the PostgreSQL database:
        ```bash
@@ -115,4 +116,4 @@ Navigate to `/opt/ermis-server/configs/`. There, you will be faced with a wide v
 > [!IMPORTANT]
 > If you want to open the server to the globe, you will also have to port forward all the aforementioned ports.
 >
-> [How to port forward](https://medium.com/@richardrolfe/a-simple-port-forwarding-on-ubuntu-using-iptables-b94a8b47a8d9)
+> [How to port forward](https://www.noip.com/support/knowledgebase/general-port-forwarding-guide)
