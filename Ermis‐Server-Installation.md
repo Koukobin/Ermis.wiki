@@ -4,17 +4,19 @@ Ermis-Server is currently available exclusively for Linux distributions, specifi
 
 ## System Requirements
 
-1. **Install JREv17+**
+1. **Install Nginx:**
+    ```bash
+    sudo add-apt-repository ppa:ondrej/nginx # Ensure correct PPA exists
+    sudo apt update
+    sudo apt install nginx-full
+    ```
+2. **Install JREv17+**
     ```bash
     sudo apt install openjdk-21-jre-headless # Not necessary to use OpenJDK or version 21 specifically
     ```
-2. **Install Database Management System:**
+3. **Install Database Management System:**
     ```bash
     sudo apt install postgresql-14
-    ```
-3. **Install Nginx:**
-    ```bash
-    sudo apt install nginx-full
     ```
 4. **Install Coturn:**
     ```bash
@@ -23,13 +25,37 @@ Ermis-Server is currently available exclusively for Linux distributions, specifi
 
 ## Setup Instructions
 
-Firstly, you will have to obtain and execute the appropriate server installer for you platform; you can acquire the latest Ermis-Server installer easily from [GitHub Releases](https://github.com/Koukobin/Ermis/releases?q=Server&expanded=true).
+Firstly, you will have to obtain and execute the appropriate server installer **- only via the terminal -** for you platform; you can acquire the latest Ermis-Server installer easily from [GitHub Releases](https://github.com/Koukobin/Ermis/releases?q=Server&expanded=true).
 
 To get the server running, follow these steps:
 
 1. **Generate an SSL Certificate**
     - I highly recommend this guide on generating SSL certificates: [_Getting Started with SSL certificates_](https://www.youtube.com/watch?v=VH4gXcvkmOY)
     > Alternatively, you can use the OpenSSL certificate generator located under `/opt/ermis-server/certificate` or follow this [basic guide](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation) I constructed/assembled to generate certificates through the terminal.
+> 
+> Or even more simply:
+> ```bash
+> openssl req -x509 -days 3650 -newkey rsa:4096 \
+> -keyout selfsigned.key -out selfsigned.crt \
+> -subj "/C=US/ST=State/L=City/O=Organization/OU=Unit/CN=example.com"
+>
+> openssl pkcs12 -export \
+>  -in selfsigned.crt \
+>  -inkey selfsigned.key \
+>  -name myalias \
+>  -out selfsigned.p12 \
+>  -passout pass:CHANGE_IT
+>
+> keytool -importkeystore \
+>  -deststorepass CHANGE_IT \
+>  -destkeypass CHANGE_IT \
+>  -destkeystore selfsigned.jks \
+>  -srckeystore selfsigned.p12 \
+>  -srcstoretype PKCS12 \
+>  -srcstorepass CHANGE_IT \
+>  -alias myalias
+> ```
+>
 2. **Configure Database:**
     1. Access the PostgreSQL shell:
        ```bash
@@ -58,7 +84,7 @@ To get the server running, follow these steps:
     su ermis
     ```
 4. **Edit Configuration Files:**
-    - Navigate to `ermis-server/configs/`. There, you will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already optimized and configured for maximum security (I explicitly declare here, though, that I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings and modify them however you like.
+    - Navigate to `/opt/ermis-server/configs/`. There, you will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already optimized and configured for maximum security (I explicitly declare here, though, that I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings and modify them however you like.
     - Inside `/server-settings/` folder you have to specify settings related to the server - such as IP address, port, backlog, the number of threads handling user interaction, and even the encryption protocols, key exchange algorithms and cipher-suites used.
     - Inside `/logger-settings/` folder you can configure the logging of the server - the logging style, the logger output etc.
     - Inside `/emailer-settings/` folder you are required to specify essential information for the emailer to operate as intended - i.e. the username and password. Additionally, you are free to change the SMTP server and port.
