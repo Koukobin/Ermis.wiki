@@ -58,28 +58,34 @@ To get the server running, follow these steps:
 >  -alias myalias # CHANGE TO SOMETHING UNIQUE
 > ```
 >
-2. **Configure Database:**
-    1. Access the PostgreSQL shell:
-       ```bash
-       sudo -u postgres psql
-       ```
-    2. Create a new user and database:
-       ```sql
-       CREATE USER ermis_admin WITH PASSWORD 'ermis_password'; -- CHANGE PASSWORD TO SOMETHING UNIQUE
-       CREATE DATABASE ermis_database;
-       GRANT ALL PRIVILEGES ON DATABASE ermis_database to ermis_admin;
-       CREATE SCHEMA public;
-       GRANT ALL ON SCHEMA public TO ermis_admin;
-       \c ermis_database;
-       SET search_path TO public;
-       ALTER ROLE ermis_admin SET search_path TO public;
-       ALTER SCHEMA public OWNER TO ermis_admin;
-       exit
-       ```
-    3. Ensure you can access the PostgreSQL database:
-       ```bash
-       psql -h 127.0.0.1 -U ermis_admin -d ermis_database
-       ```
+
+2. **Access the PostgreSQL shell and ensure you can access the ermis_database via ermis_admin user created during the installation process:**
+   ```bash
+   psql -h 127.0.0.1 -U ermis_admin -d ermis_database
+   ```
+> [!NOTE]
+> If this fails, create database manually: 
+> 1. Access the PostgreSQL shell
+>    ```bash
+>    sudo -u postgres psql
+>    ```
+> 2. Create a new user and database:
+>    ```sql
+>    CREATE USER ermis_admin WITH PASSWORD 'ermis_password'; -- CHANGE PASSWORD TO SOMETHING UNIQUE
+>    CREATE DATABASE ermis_database;
+>    GRANT ALL PRIVILEGES ON DATABASE ermis_database to ermis_admin;
+>    CREATE SCHEMA public;
+>    GRANT ALL ON SCHEMA public TO ermis_admin;
+>    \c ermis_database;
+>    SET search_path TO public;
+>    ALTER ROLE ermis_admin SET search_path TO public;
+>    ALTER SCHEMA public OWNER TO ermis_admin;
+>    exit
+>    ```
+> 3. Ensure you can access the PostgreSQL database:
+>    ```bash
+>    psql -h 127.0.0.1 -U ermis_admin -d ermis_database
+>    ```
 
     The rest of the database will be automatically configured once the server runs.
 3. Change into `ermis` user:
