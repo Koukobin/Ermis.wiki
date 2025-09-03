@@ -9,7 +9,7 @@ git clone https://github.com/Koukobin/Ermis.git
 
 ## Install Flutter
 
-```bash 
+```bash
 sudo apt update
 sudo apt upgrade
 
@@ -18,14 +18,17 @@ sudo apt-get install -y curl git unzip xz-utils zip libglu1-mesa
 
 sudo apt-get install libc6:amd64 libstdc++6:amd64 lib32z1 libbz2-1.0:amd64
 
-wget https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.29.0-stable.tar.xz
-tar xf flutter_linux_3.29.0-stable.tar.xz
+cd /opt/
+
+sudo wget https://storage.googleapis.com/flutter_infra_release/releases/stable/linux/flutter_linux_3.29.0-stable.tar.xz
+sudo tar xf flutter_linux_3.29.0-stable.tar.xz
+sudo rm -r  flutter_linux_3.29.0-stable.tar.xz
 
 # Subsequently add Flutter to the Bash PATH
 echo '' >> ~/.bashrc
 echo '' >> ~/.bashrc
 echo '# Flutter' >> ~/.bashrc
-echo 'export PATH="$PATH:$HOME/flutter/bin"' >> ~/.bashrc
+echo 'export PATH=/opt/flutter/bin:$PATH' >> ~/.bashrc
 source ~/.bashrc
 
 sudo chown -R $(whoami):$(whoami) /opt/flutter
@@ -33,8 +36,11 @@ sudo chown -R $(whoami):$(whoami) /opt/flutter
 flutter --version
 flutter doctor
 
+# Optional: configure for Linux app development
 sudo apt install clang
 sudo apt install ninja-build
+apt install cmake
+apt install libgtk-3-dev
 ```
 > **Optional:** Upgrade Flutter to latest version:
 >
