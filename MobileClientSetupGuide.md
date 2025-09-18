@@ -107,10 +107,10 @@ shopt -u extglob     # Optionally disable extended globbing afterwards
 sdkmanager "emulator"
 sdkmanager "platform-tools"
 sdkmanager "tools"
-sdkmanager "platforms;android-33"
+sdkmanager "platforms;android-35"
 
-sdkmanager "system-images;android-33;google_apis;x86_64"
-avdmanager create avd -n MyEmulator -k "system-images;android-33;google_apis;x86_64" --device "pixel"
+sdkmanager "system-images;android-35;google_apis;x86_64"
+avdmanager create avd -n Android_15_Emulator -k "system-images;android-35;google_apis;x86_64" --device "pixel"
 ```
 
 ## Debute Android emulator
