@@ -116,11 +116,11 @@ avdmanager create avd -n Android_15_Emulator -k "system-images;android-35;google
 ## Debute Android emulator
 
 ```bash
-emulator -avd MyEmulator
+emulator -avd Android_15_Emulator
 ```
 OR (Personally, I have found that the following command yields better overall performance and responsiveness)
 ```bash
-emulator -avd MyEmulator     -no-snapshot-load     -no-boot-anim     -gpu host     -memory 4096     -accel on
+emulator -avd Android_15_Emulator     -no-snapshot-load     -no-boot-anim     -gpu host     -memory 4096     -accel on
 ```
 
 # Run App
