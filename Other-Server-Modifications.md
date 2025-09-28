@@ -19,7 +19,7 @@ PG_PORT="5432"
 PG_DB="ermis_database"
 
 # SQL query to delete rows from table `user_ips` older than one month
-SQL_QUERY="DELETE FROM user_ips WHERE logged_in_at < NOW() - INTERVAL '1 month';"
+SQL_QUERY="DELETE FROM user_devices WHERE logged_in_at < NOW() - INTERVAL '1 month';"
 
 # Run the query using psql
 export PGPASSWORD=$PG_PASSWORD
