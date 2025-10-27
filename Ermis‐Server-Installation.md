@@ -25,7 +25,7 @@ Ermis-Server is currently available exclusively for Linux distributions, specifi
 
 ## Setup Instructions
 
-Firstly, you will have to obtain and execute the appropriate server installer **- only via the terminal -** for you platform; you can acquire the latest Ermis-Server installer easily from [GitHub Releases](https://github.com/Koukobin/Ermis/releases?q=Server&expanded=true).
+Firstly, you will have to obtain and execute the appropriate server installer **- only via the terminal using `sudo dpkg -i ermis-server.deb` -** for your individual platform; you can acquire the latest Ermis-Server installer easily from [GitHub Releases](https://github.com/Koukobin/Ermis/releases?q=Server&expanded=true).
 
 To get the server running, follow these steps:
 
@@ -109,6 +109,7 @@ Navigate to `/opt/ermis-server/configs/`. There, you will be faced with a wide v
     - Once configured, **use the provided scripts** to run the application directly through the terminal:
         1. `sudo systemctl enable ermis-server.service`
         2. `sudo systemctl start ermis-server.service` or `cd /opt/ermis-server/ && ./ermis-server.sh`
+        3. `sudo systemctl start nginx && sudo systemctl restart nginx`
 6. **Open UDP/TCP ports - if firewall is enabled:**
    ```bash
    sudo ufw allow 80   # Required for Nginx server
