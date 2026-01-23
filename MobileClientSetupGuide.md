@@ -75,7 +75,7 @@ Download the Android SDK Command-Line Tools.
 
 ```bash
 mkdir -p ~/Android/Sdk/
-mv ~/Downloads/`commandlinetools-linux-NUMBER_latest.zip` Android/Sdk/
+mv ~/Downloads/`commandlinetools-linux-NUMBER_latest.zip` ~/Android/Sdk/
 
 # Add Android SDK to Bash PATH
 echo '' >> ~/.bashrc
@@ -99,6 +99,11 @@ mkdir latest
 shopt -s extglob     # Enable extended globbing
 mv !(latest) latest/ # Move everything into `latest` excluding itself
 shopt -u extglob     # Optionally disable extended globbing afterwards
+```
+## Install Java21
+
+```bash
+sudo apt install openjdk-21-jdk # Crucial to install this version to ensure it is compatible with Gradle version used in Flutter project
 ```
 
 ## Install Android emulator
@@ -135,6 +140,6 @@ flutter run
 ```
 
 > [!NOTE]
-> **Note:** If you encounter "filename too long" errors, you may have to move the ermis_client flutter app in a non-encrypted partition.  
+> **Note:** If you encounter "filename too long" errors, you may have to move the ermis_client flutter app into a non-encrypted partition.  
 > More information regarding this issue [here](https://github.com/flutter/flutter/issues/138748) and [here](https://stackoverflow.com/questions/77511262/cant-run-flutter-project-on-emulator-filename-too-long-error/77518558).
 >
