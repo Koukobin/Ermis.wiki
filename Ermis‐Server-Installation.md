@@ -110,6 +110,10 @@ Navigate to `/opt/ermis-server/configs/`. There, you will be faced with a wide v
         1. `sudo systemctl enable ermis-server.service`
         2. `sudo systemctl start ermis-server.service` or `cd /opt/ermis-server/ && ./ermis-server.sh`
         3. `sudo systemctl start nginx && sudo systemctl restart nginx`
+    - You can, in addition, view systemd logs using journalctl:
+        ```bash
+        journalctl -u ermis-server.service -e
+        ```
 6. **Open UDP/TCP ports - if firewall is enabled:**
    ```bash
    sudo ufw allow 80   # Required for Nginx server
