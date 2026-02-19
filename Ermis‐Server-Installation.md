@@ -93,19 +93,20 @@ To get the server running, follow these steps:
     su ermis
     ```
 4. **Edit Configuration Files:**  
-Navigate to `/opt/ermis-server/configs/`. There, you will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already optimized and configured for maximum security (I explicitly declare here, though, that I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings and modify them however you like.
+Navigate to `/etc/ermis-server/configs/`. There, you will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already optimized and configured for maximum security (I explicitly declare here, though, that I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings and modify them however you like.
     - Inside `/server-settings/` folder you have to specify settings related to the server - such as IP address, port, backlog, the number of threads handling user interaction, and even the encryption protocols, key exchange algorithms and cipher-suites used.
          * Specify **IP address in `general-settings`**
-         * Specify **keystore location and password in `ssl-settings`**
+         * Specify **keystore location in `ssl-settings`**
     - Inside `/logger-settings/` folder you can configure the logging of the server - the logging style, the logger output etc.
     - Inside `/emailer-settings/` folder you are required to specify essential information for the emailer to operate as intended - i.e. the username and password. Additionally, you are free to change the SMTP server and port.
-         * Specify **SMTP username and password in `general-settings`**
+         * Specify **SMTP username in `general-settings`**
     - Inside `/email-templates/` folder you can customize the UI of emails sent to users, including the verification code UI.
     - Inside `/donation-settings/` folder you can place your donation page HTML or redirect clients to another website. There is already a very basic and rudimental donation page integrated (it does not work all too well though).
     - Lastly `/database-settings/` folder you can modify all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credentials (username, password, address port) on the settings.
-         * Specify **`ermis_admin` password in `general-settings`**
-         * Specify **keystore location and password in `general-settings`**
-5. **Start the Server:**
+         * Specify **keystore location in `general-settings`**
+5. **Configure systemd credentials:**
+    - Refer to `/usr/share/doc/ermis-server/README.Debian`
+6. **Start the Server:**
     - Once configured, **use the provided scripts** to run the application directly through the terminal:
         1. `sudo systemctl enable ermis-server.service`
         2. `sudo systemctl start ermis-server.service` or `cd /opt/ermis-server/ && ./ermis-server.sh`
@@ -114,7 +115,7 @@ Navigate to `/opt/ermis-server/configs/`. There, you will be faced with a wide v
         ```bash
         journalctl -u ermis-server.service -e
         ```
-6. **Open UDP/TCP ports - if firewall is enabled:**
+7. **Open UDP/TCP ports - if firewall is enabled:**
    ```bash
    sudo ufw allow 80   # Required for Nginx server
    sudo ufw allow 443  # Required for Nginx server
