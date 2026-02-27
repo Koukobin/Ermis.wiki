@@ -106,6 +106,11 @@ Navigate to `/etc/ermis-server/configs/`. There, you will be faced with a wide v
          * Specify **keystore location in `general-settings`**
 5. **Configure systemd credentials:**
     - Refer to `/usr/share/doc/ermis-server/README.Debian`
+
+> [!NOTE]
+>
+> You can configure systemd passwords only as root.
+
 6. **Start the Server:**
     - Once configured, **use the provided scripts** to run the application directly through the terminal:
         1. `sudo systemctl enable ermis-server.service`
