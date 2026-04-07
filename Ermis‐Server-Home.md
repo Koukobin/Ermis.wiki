@@ -23,3 +23,13 @@ chmod +x build.sh
 ```bash
 mvn exec:java
 ```
+
+# Running Integration Tests
+
+To run integration tests, you'll need Docker installed. On **Debian Linux**:
+```bash
+sudo apt update && sudo apt install -y docker.io docker-compose
+sudo groupadd -f docker
+sudo gpasswd -a $USER docker
+sudo service docker restart
+```
