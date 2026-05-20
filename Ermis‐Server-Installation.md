@@ -1,5 +1,64 @@
 Ermis-Server is currently available exclusively for Linux distributions, specifically Debian-based ones, and this is unlikely to change in the near future.
 
+# Docker Install
+
+## Prerequisites
+
+Ensure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your server.
+
+## Deployment
+
+1. **Create dedicated directory:**
+   ```bash
+   mkdir `~/docker/ermis-server`
+   ```
+2. **Obtain and decompress the `ermis-docker.zip`; you can acquire the latest Ermis-Server installer easily from GitHub Releases:**
+   ```bash
+   wget https://github.com/Koukobin/Ermis/releases/tag/server-vX.Y.Z/ermis-docker-X.Y.Z.tar.gz
+   mv docker.zip ~/docker/ermis-server/
+   cd ~/docker/ermis-server/ && tar -xzf ermis-docker-X.Y.Z.tar.gz
+   ```
+3. **Setup**
+   ```bash
+   ./setup.sh
+   ```
+4. **Define Secrets**
+   ```bash
+   ./set_secret.sh
+   ```
+5. **Generate SSL Certificate**
+   ```bash
+   ./openssl-certificate-generator.sh
+   ```
+6. **Run Docker**
+   ```bash
+   docker compose up
+   ```
+   If compose runs _successfully with no errors_, you can run Docker in detached mode using the -d flag:
+   ```bash
+   docker compose up -d
+   ```
+
+> [!TIP]
+> You can read docker logs via
+> ```docker compose logs -f ermis-server```
+
+> [!NOTE]
+> **Once a db user is configured** - with a db password defined in
+> docker secrets -, **his credentials are immutable**, meaning that if the db password is subsequently
+> changed using `./set_secret.sh`, that change won't be reflected in the actual db user.
+>
+> Consequently, you have to manually update the db users' password:
+> ```bash
+> docker exec -it ermis-server bash
+> psql -U postgres
+> ALTER USER ermis_admin WITH PASSWORD 'your_new_password'; # Don't forget semicolon
+> \q
+> exit
+> ```
+
+---
+
 # Debian-based Linux distributions
 
 ## System Requirements
@@ -29,10 +88,16 @@ Firstly, you will have to obtain and execute the appropriate server installer **
 
 To get the server running, follow these steps:
 
-1. **Generate an SSL Certificate**
-    - I highly recommend this guide on generating SSL certificates: [_Getting Started with SSL certificates_](https://www.youtube.com/watch?v=VH4gXcvkmOY)
+1. **Generate an SSL Certificate**  
+   - I highly recommend this guide on generating SSL certificates: [_Getting Started with SSL certificates_](https://www.youtube.com/watch?v=VH4gXcvkmOY)
+> [!IMPORTANT]
+> SSL CERTS ARE LOCATED UNDER `/etc/ermis-server/certs`
+>
+> By default, server configs point to `keystore.jks` `server_full.pem` `server.key` (which live under `/etc/ermis-server/certs`)
+>
+
 > [!TIP]
-> Alternatively, you can use the OpenSSL certificate generator located under `/opt/ermis-server/certificate` or follow this [basic guide](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation) I constructed/assembled to generate certificates through the terminal.
+> Alternatively, you can use the OpenSSL certificate generator located under `/etc/ermis-server/certs` or follow this [basic guide](https://github.com/Koukobin/Ermis/wiki/Certificate-Generation) I constructed/assembled to generate certificates through the terminal.
 >
 > Or even more simply:
 >
@@ -96,14 +161,12 @@ To get the server running, follow these steps:
 Navigate to `/etc/ermis-server/configs/`. There, you will be faced with a wide variety of configurations that can tailor the server as well as the database however you desire. However, I recommend you don't touch anything - only specify the required fields for the server to run properly. For the most part, everything is already optimized and configured for maximum security (I explicitly declare here, though, that I won't be liable if this turns out not to be the case). Nevertheless, you are free to tinker with the settings and modify them however you like.
     - Inside `/server-settings/` folder you have to specify settings related to the server - such as IP address, port, backlog, the number of threads handling user interaction, and even the encryption protocols, key exchange algorithms and cipher-suites used.
          * Specify **IP address in `general-settings`**
-         * Specify **keystore location in `ssl-settings`**
     - Inside `/logger-settings/` folder you can configure the logging of the server - the logging style, the logger output etc.
     - Inside `/emailer-settings/` folder you are required to specify essential information for the emailer to operate as intended - i.e. the username and password. Additionally, you are free to change the SMTP server and port.
          * Specify **SMTP username in `general-settings`**
     - Inside `/email-templates/` folder you can customize the UI of emails sent to users, including the verification code UI.
     - Inside `/donation-settings/` folder you can place your donation page HTML or redirect clients to another website. There is already a very basic and rudimental donation page integrated (it does not work all too well though).
     - Lastly `/database-settings/` folder you can modify all kinds of settings related to the database and its connection with the server - e.g driver settings, pooling settings, hashing options and so forth. The setup of the database has already been discussed/addressed. In addition, you are required to enter databases credentials (username, password, address port) on the settings.
-         * Specify **keystore location in `general-settings`**
 5. **Configure systemd credentials:**
     - Refer to `/usr/share/doc/ermis-server/README.Debian`
 
