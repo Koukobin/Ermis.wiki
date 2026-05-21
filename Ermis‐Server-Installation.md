@@ -10,13 +10,13 @@ Ensure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compos
 
 1. **Create dedicated directory:**
    ```bash
-   mkdir -p `~/docker/ermis-server`
+   mkdir -p ~/docker/ermis-server
+   cd ~/docker/ermis-server
    ```
 2. **Download and extract `ermis-docker.tar.gz`. You can easily obtain the latest version from GitHub Releases:**
    ```bash
-   wget https://github.com/Koukobin/Ermis/releases/tag/server-vX.Y.Z/ermis-docker-X.Y.Z.tar.gz
-   mv docker.zip ~/docker/ermis-server/
-   cd ~/docker/ermis-server/ && tar -xzf ermis-docker-X.Y.Z.tar.gz
+   wget https://github.com/Koukobin/Ermis/releases/download/server-vX.Y.Z/ermis-docker-X.Y.Z.tar.gz
+   tar -xf ermis-docker-X.Y.Z.tar.gz
    ```
 3. **Setup**
    ```bash
