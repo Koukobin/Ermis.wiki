@@ -12,7 +12,7 @@ Ensure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compos
    ```bash
    mkdir `~/docker/ermis-server`
    ```
-2. **Obtain and decompress the `ermis-docker.zip`; you can acquire the latest Ermis-Server installer easily from GitHub Releases:**
+2. **Obtain and decompress the `ermis-docker.tar.gz`; you can acquire the latest easily from GitHub Releases:**
    ```bash
    wget https://github.com/Koukobin/Ermis/releases/tag/server-vX.Y.Z/ermis-docker-X.Y.Z.tar.gz
    mv docker.zip ~/docker/ermis-server/
@@ -20,7 +20,8 @@ Ensure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compos
    ```
 3. **Setup**
    ```bash
-   ./setup.sh
+   sed -i 's|ermis-server|koukobin/ermis-server:1.3.0|g' setup_configs.sh 
+   ./setup_configs.sh
    ```
 4. **Define Secrets**
    ```bash
