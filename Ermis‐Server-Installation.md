@@ -20,7 +20,7 @@ Ensure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compos
    ```
 3. **Setup**
    ```bash
-   sed -i 's|ermis-server|koukobin/ermis-server:1.3.0|g' setup_configs.sh 
+   sed -i 's|ermis-temp ermis-server|ermis-temp koukobin/ermis-server:1.3|' setup_configs.sh
    ./setup_configs.sh
    ```
 4. **Define Secrets**
