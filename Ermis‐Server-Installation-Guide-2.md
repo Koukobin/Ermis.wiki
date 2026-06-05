@@ -1,6 +1,8 @@
 ### Comprehensive guide for installation of ermis-server.
 
 This guide covers versions:
+* _v1.4.0-rc7_
+* _v1.4.0-rc6_
 * _v1.4.0-rc5_
 * _v1.4.0-rc4_
 * _v1.4.0-rc3_
