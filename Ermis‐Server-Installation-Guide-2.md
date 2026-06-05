@@ -33,7 +33,7 @@ This guide covers versions:
    ```
 4. **Define Secrets**
    ```bash
-   chmod set_secret.sh
+   chmod +x set_secret.sh
    ./set_secret.sh
    ```
 5. **Generate SSL Certificate**
