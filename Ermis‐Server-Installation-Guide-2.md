@@ -29,6 +29,7 @@ This guide covers versions:
 3. **Setup**
    ```bash
    chmod +x setup_configs.sh
+   sed -i 's/\[ -s/\[ -n/g' setup_configs.sh
    ./setup_configs.sh
    ```
 4. **Define Secrets**
