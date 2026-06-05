@@ -28,14 +28,17 @@ This guide covers versions:
    ```
 3. **Setup**
    ```bash
+   chmod +x setup_configs.sh
    ./setup_configs.sh
    ```
 4. **Define Secrets**
    ```bash
+   chmod set_secret.sh
    ./set_secret.sh
    ```
 5. **Generate SSL Certificate**
    ```bash
+   chmod +x gen_certs.sh
    ./gen_certs.sh
    sudo chown 999:999 certs/server_plain.key
    sudo chmod 600 certs/server_plain.key
