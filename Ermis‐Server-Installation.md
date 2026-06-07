@@ -9,6 +9,8 @@ All guides for the installation of each dedicated version beginning from _v1.2.0
 
 * [v1.4.0-rc8](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation-Guide-3)
 
+#
+
 * [v1.4.0-rc7](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation-Guide-2)
 * [v1.4.0-rc6](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation-Guide-2)
 * [v1.4.0-rc5](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation-Guide-2)
