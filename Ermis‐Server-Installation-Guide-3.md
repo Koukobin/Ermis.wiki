@@ -11,6 +11,10 @@ This guide covers versions:
 - Ensure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your server.
 - SMTP credentials (Gmail, ProtonMail, private Stalwart SMTP server, etc.)
 
+> [!IMPORTANT]
+>
+> If you are migrating from a previous version (e.g `v1.4.0-rc7`), you will have to purge your `ermis-configs` directory and re-execute `setup_configs.sh`.
+
 ## Deployment
 
 1. **Create dedicated directory:**
