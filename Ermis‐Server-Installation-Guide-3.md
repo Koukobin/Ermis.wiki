@@ -1,6 +1,7 @@
 ### Comprehensive guide for installation of ermis-server.
 
 This guide covers versions:
+* _v1.4.0-rc9_
 * _v1.4.0-rc8_
 
 # Docker Install
