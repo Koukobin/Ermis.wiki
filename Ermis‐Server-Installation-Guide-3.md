@@ -22,7 +22,7 @@ This guide covers versions:
    mkdir -p ~/docker/ermis-server
    cd ~/docker/ermis-server
    ```
-2. **Download and extract `ermis-docker.tar.gz`. You can easily obtain the latest version from GitHub Releases:**
+2. **Download and extract `ermis-docker.tar.gz`. You can easily obtain the latest version from [GitHub Releases](https://github.com/Koukobin/Ermis/releases):**
    ```bash
    wget https://github.com/Koukobin/Ermis/releases/download/server-vX.Y.Z/ermis-docker-X.Y.Z.tar.gz
    tar -xf ermis-docker-X.Y.Z.tar.gz
