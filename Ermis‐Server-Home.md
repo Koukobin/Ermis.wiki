@@ -44,7 +44,11 @@ To run using Docker:
 cp Docker/bootstrap/*.sh .
 ```
 2. Follow the Docker [setup guide](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation) for the appropriate version.
-3. Initialize compose:
+3. Add `.env` file specifying server version:
+``` bash
+echo "SERVER_VERSION=stable" > .env
+```
+4. Initialize compose:
 ```bash
 docker compose -f docker.compose.dev.yml up --build
 ```
