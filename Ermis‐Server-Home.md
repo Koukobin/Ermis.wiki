@@ -34,7 +34,7 @@ mvn exec:java
 ```
 
 > [!NOTE]
-> You don't need to specify an emailer on dev mode.
+> You don't need to specify an emailer in dev mode.
 
 ## Running using Docker
 To run using Docker:
