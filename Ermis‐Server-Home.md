@@ -19,9 +19,34 @@ In order to set up Ermis-Server locally, and tailor it to your liking — follow
 chmod +x build.sh
 ./build.sh
 ```
-5. Enter `Ermis-Server` folder, and finally you can run
+5. Enter `Ermis-Server` folder. You can then run:
+
+> [!NOTE]
+> When running normally, you must specify `/etc/ermis-server/configs/dev.conf`.  
+> Either install ermis-server system-wide, or simply copy the config file:
+> ```bash
+> sudo mkdir -p /etc/ermis-server/
+> sudo cp Installers/Unix/DEB/ermis-server-installer_all/etc/ermis-server/configs/dev.conf /etc/ermis-server/dev.conf
+> ```
+
 ```bash
 mvn exec:java
+```
+
+> [!NOTE]
+> You don't need to specify an emailer on dev mode.
+
+## Running using Docker
+To run using Docker:
+
+1. Copy bootstrap scripts:
+```bash
+cp Docker/bootstrap/*.sh .
+```
+2. Follow the Docker [setup guide](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation) for the appropriate version.
+3. Initialize compose:
+```bash
+docker compose -f docker.compose.dev.yml up --build
 ```
 
 # Running Integration Tests
