@@ -16,7 +16,7 @@ My vision while creating Ermis was to develop a server-side application that any
 TL;DR, in layman's terms:
 
 * Ermis is a _messaging platform_.
-* Imagine if WhatsApp was not owned by Meta, and instead absolutely anyone was allowed to copy the platform, and host it themselves _(under the prerequisite all his source code modifications remain open-source, see [AGPL License](https://github.com/Koukobin/Ermis/wiki/License))_.
+* Imagine if WhatsApp was not owned by Meta, and instead absolutely anyone was allowed to copy the platform, and host it themselves _(under the prerequisite all their source code modifications remain open-source; see [AGPL License](https://github.com/Koukobin/Ermis/wiki/License))_.
 * Any person, group, or company can run their own ermis server for themselves or for the public even.
 * You dont need to know every single bit about how the back end works to host your own instance (_though running one requires a bit of IT knowledge_).
 
