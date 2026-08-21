@@ -13,6 +13,13 @@ _Keep in mind that this wiki is still a work in progress, and certain parts may 
 
 My vision while creating Ermis was to develop a server-side application that anyone can deploy with ease and efficiency to ensure it can run on even the oldest hardware. Alongside this, I aimed to build a client-side application - that boasts an intuitive and user-friendly interface - with a solid performance to complement the server. With a primary focus on security, the Ermis platform employs robust encryption methods to ensure the protection of user data and privacy. Ultimately, I aimed to create a platform where users can communicate freely and openly, knowing their information is safe from prying eyes. My ultimate aim is to create a platform that anyone can host with ease and communicate with.
 
+TL;DR, in layman's terms:
+
+* Ermis is a _messaging platform_.
+* Imagine if WhatsApp was not owned by Meta, and instead absolutely anyone was allowed to copy the platform, and host it themselves _(under the prerequisite all his source code modifications remain open-source, see [AGPL License](https://github.com/Koukobin/Ermis/wiki/License))_.
+* Any person, group, or company can run their own ermis server for themselves or for the public even.
+* You dont need to know every single bit about how the back end works to host your own instance (_though running one requires a bit of IT knowledge_).
+
 # Challenges Encountered
 
 I have dedicated an immense amount of my life to building and refining this suite of applications. Finally seeing it emerge is cathartic, to say the least. The journey has been tough; I’ve genuinely lost count of how many times I’ve gone mad at a software bug or error. I have encountered hundreds of issues and problems, and resolving them took more time than I would like to admit.
