@@ -151,6 +151,14 @@ To get the server running, follow these steps:
 > Or even more simply:
 >
 > ```bash
+> # First switch to `ermis` user
+> su ermis
+>
+> # Create `certs` directory
+> cd /etc/ermis-server/
+> mkdir certs
+> cd certs
+>
 > openssl req -x509 -days 3650 -newkey rsa:4096 \
 > -keyout selfsigned.key -out selfsigned.crt \
 > -subj "/C=US/ST=State/L=City/O=Organization/OU=Unit/CN=example.com" # CHANGE TO SOMETHING UNIQUE
