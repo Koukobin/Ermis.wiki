@@ -159,25 +159,30 @@ To get the server running, follow these steps:
 > mkdir certs
 > cd certs
 >
-> openssl req -x509 -days 3650 -newkey rsa:4096 \
-> -keyout selfsigned.key -out selfsigned.crt \
-> -subj "/C=US/ST=State/L=City/O=Organization/OU=Unit/CN=example.com" # CHANGE TO SOMETHING UNIQUE
->
+> # CHANGE TO SOMETHING UNIQUE
+> ALIAS=MY_ALIAS
+> PASS=CHANGE_ME
+> SUBJ="/C=US/ST=State/L=City/O=Organization/OU=Unit/CN=example.com"
+> 
+> openssl req -x509 -days 3650 -newkey rsa:4096 -nodes \
+>   -keyout selfsigned.key -out selfsigned.crt \
+>   -subj "$SUBJ"
+> 
 > openssl pkcs12 -export \
->  -in selfsigned.crt \
->  -inkey selfsigned.key \
->  -name myalias \ # CHANGE TO SOMETHING UNIQUE
->  -out selfsigned.p12 \
->  -passout pass:CHANGE_IT # CHANGE TO SOMETHING UNIQUE
+>   -in selfsigned.crt \
+>   -inkey selfsigned.key \
+>   -name "$ALIAS" \
+>   -out selfsigned.p12 \
+>   -passout pass:"$PASS"
 >
 > keytool -importkeystore \
->  -deststorepass CHANGE_IT \ # CHANGE TO SOMETHING UNIQUE
->  -destkeypass CHANGE_IT \ # CHANGE TO SOMETHING UNIQUE
->  -destkeystore selfsigned.jks \
->  -srckeystore selfsigned.p12 \
->  -srcstoretype PKCS12 \
->  -srcstorepass CHANGE_IT \ # CHANGE TO SOMETHING UNIQUE
->  -alias myalias # CHANGE TO SOMETHING UNIQUE
+>   -deststorepass "$PASS" \
+>   -destkeypass "$PASS" \
+>   -destkeystore selfsigned.jks \
+>   -srckeystore selfsigned.p12 \
+>   -srcstoretype PKCS12 \
+>   -srcstorepass "$PASS" \
+>   -alias "$ALIAS"
 > ```
 >
 
