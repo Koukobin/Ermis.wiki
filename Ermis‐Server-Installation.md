@@ -5,6 +5,10 @@ All guides for the installation of each dedicated version beginning from _v1.2.0
 
 ---
 
+### Version 2
+
+* [v2.0.0](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation-Guide-4)
+
 ### Version 1
 
 * [v1.4.0-C](https://github.com/Koukobin/Ermis/wiki/Ermis%E2%80%90Server-Installation-Guide-3)
